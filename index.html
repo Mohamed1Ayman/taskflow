@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Modern Todo App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- HEADER -->
+        <div class="app-header">
+            <div class="logo">TaskFlow</div>
+            <h1>My Tasks</h1>
+            <div class="stats">
+                <span id="totalTasks">0</span> tasks • 
+                <span id="doneTasks">0</span> completed
+            </div>
+        </div>
+
+        <!-- INPUT -->
+        <div class="input-area">
+            <input type="text" id="taskInput" placeholder="Add a new task..." maxlength="100">
+            <button class="add-btn" id="addBtn" title="Add Task">
+                <i class="fa-solid fa-plus"></i>
+            </button>
+        </div>
+
+        <!-- TOOLBAR -->
+        <div class="toolbar">
+            <div class="filter-btns">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="done">Completed</button>
+            </div>
+            <button class="reset-btn" id="resetBtn" title="Reset All Tasks">
+                <i class="fa-solid fa-arrow-rotate-left"></i> Reset All
+            </button>
+        </div>
+
+        <!-- TASKS LIST -->
+        <div class="tasks-list" id="tasksList">
+            <div class="empty-state">
+                <i class="fa-regular fa-clipboard"></i>
+                <p>No tasks yet</p>
+                <span>Add your first task above</span>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="app-footer">
+            <span id="remainingText">0 tasks remaining</span>
+            <button class="clear-done-btn" id="clearDoneBtn">Clear completed</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
